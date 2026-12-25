@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mac 免费签到助手"
+  short_description: "发现 Mac 应用的免费签到入口，核对签到记录，按需执行已授权的前台签到"
+  default_prompt: "用 $mac-auto-checkin 只读检查签到助手状态、免费签到候选和今天的回执，不点击或启动客户端。"
